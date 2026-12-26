@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#060e1a"/>
+<meta name="robots" content="index,follow"/>
+<meta name="color-scheme" content="dark light"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="ملی‌گارد"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"/>
+<title>ملی‌گارد | نسخهٔ نمایشی عمومی</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<a class="skip" href="#page-content">رفتن به محتوا</a>
+
+<div id="mg-login" style="display:none"></div><div class="app-shell mg-locked">
+  <aside class="sidebar" id="sidebar"><button class="collapse-btn" id="v2-collapse" type="button" aria-label="جمع کردن منو" title="جمع/باز کردن منو (Alt+B)">›</button>
+    <a class="brand" href="#" aria-label="صفحه اصلی">
+      <img class="brand-mark" src="assets/logo-128.png" alt="نشان ملی‌گارد"/>
+      <span class="brand-copy"><strong>ملی‌گارد</strong><small>محیط آزمایشگاهی · محلی</small></span>
+    </a>
+    <div class="workspace-switcher">
+      <span class="workspace-icon">ب</span>
+      <span class="workspace-copy"><small>فضای کاری</small><strong>بانک پایلوت</strong></span>
+      <span class="chevron">⌄</span>
+    </div>
+    <nav class="primary-nav" id="primary-nav" aria-label="ناوبری اصلی"></nav>
+    <div class="sidebar-bottom">
+      <div class="demo-note">
+        <span class="demo-note-icon">i</span>
+        <span><strong>محیط نمایشی</strong><small>همه داده‌ها ساختگی‌اند</small></span>
+      </div>
+      <button class="profile-button" id="profile-button" type="button">
+        <span class="avatar">م‌ن</span>
+        <span class="profile-copy"><strong>مریم نادری</strong><small>تحلیل‌گر ارشد</small></span>
+        <span class="chevron">⌄</span>
+      </button>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="mobile-menu" aria-label="منو" type="button">☰</button>
+      <div class="breadcrumb"><span>فضای کاری</span><b>/</b><strong id="breadcrumb-current">نمای کلی</strong></div>
+      <div class="topbar-actions">
+        <label class="global-search">
+          <span class="search-icon">⌕</span>
+          <input id="global-search" type="search" placeholder="جست‌وجوی پرونده، هشدار یا شناسه..."/>
+          <kbd>⌘ K</kbd>
+        </label>
+        <button class="icon-button" id="v2-palette" type="button" aria-label="پالت فرمان (Ctrl+K)" title="پالت فرمان (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg></button><button class="icon-button" id="v2-theme" type="button" aria-label="تغییر پوسته" title="تغییر پوسته (Alt+T)"></button><button class="icon-button notification-button" id="notification-button" type="button" aria-label="اعلان‌ها"><span>♧</span><i></i></button>
+        <div class="environment-pill"><span></span> محیط آزمایشی</div>
+      </div>
+    </header>
+    <section class="page-content" id="page-content" aria-live="polite"></section>
+  </main><nav class="mg-bottom-nav" id="mg-bottom-nav" aria-label="ناوبری موبایل">
+  <button type="button" data-page="overview" class="active">
+    <span class="icon">◫</span>
+    <span class="label">نمای کلی</span>
+  </button>
+  <button type="button" data-page="alerts">
+    <span class="icon">◉</span>
+    <span class="label">هشدارها</span>
+  </button>
+  <button type="button" data-page="cases">
+    <span class="icon">▣</span>
+    <span class="label">پرونده</span>
+  </button>
+  <button type="button" data-page="network">
+    <span class="icon">◎</span>
+    <span class="label">کشف</span>
+  </button>
+  <button type="button" id="allPages">
+    <span class="icon">☰</span>
+    <span class="label">بیشتر</span>
+  </button>
+</nav>
+</div>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="details-drawer" id="details-drawer" aria-label="جزئیات">
+  <div class="drawer-content" id="drawer-content"></div>
+</aside>
+<div class="toast-region" id="toast-region" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
